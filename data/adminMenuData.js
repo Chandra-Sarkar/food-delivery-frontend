@@ -1,0 +1,74 @@
+module.exports = [
+  {
+    id: 1,
+    name: "Dashboard Admin",
+    icon: "la-home",
+    routePath: "/admin/dashboard",
+    active: "active",
+  },
+  {
+    id: 2,
+    name: "Manage Menu",
+    icon: "la-building",
+    routePath: "/admin/manage-menu",
+    active: "",
+  },
+  {
+    id: 3,
+    name: "Additional Items",
+    icon: "la-wallet",
+    routePath: "/admin/additional-items",
+    active: "",
+  },
+  // {
+  //   id: 4,
+  //   name: "List Order",
+  //   icon: "la-file-alt",
+  //   routePath: "/admin/list-order",
+  //   active: "",
+  // },
+  {
+    id: 5,
+    name: "Manage Delivery Boy",
+    icon: "la-id-badge",
+    routePath: "/admin/manage-delivery-boy",
+    active: "",
+  },
+  {
+    id: 6,
+    name: "Manage Customer",
+    icon: "la-boxes",
+    routePath: "/admin/manage-customer",
+    active: "",
+  },
+  {
+    id: 4,
+    name: "List Order",
+    icon: "la-file-alt",
+    routePath: "/admin/list-order",
+    active: "",
+  },
+
+  // {
+  //   id: 6,
+  //   name: "Search Transaction",
+  //   icon: "la-wallet",
+  //   routePath: "/admin/payments",
+  //   active: "",
+  // },
+  // {
+  //   id: 7,
+  //   name: "Report",
+  //   icon: "la-file-alt",
+  //   routePath: "/admin/report",
+  //   active: "",
+  // },
+
+  /*  {
+    id: 15,
+    name: "Logout",
+    icon: "la-sign-out",
+    routePath: "/",
+    active: "",
+  }, */
+];
